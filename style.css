@@ -1,0 +1,122 @@
+/* #idname { 
+
+
+}
+#classname{
+
+}
+#h1{
+font-weight:bolder ;
+}
+#css properties :- 
+color : blue ; use for change text color .
+background color : red ; use for\
+background : rgba(255,255,255,0-1)
+                 red| green|blue (a = opacity)
+                 color : #ffffff = white (6 digit )
+                 color : #fff = white (3 digit)
+                 color : #000 = black (3 digit )
+#text-prporties :- 
+ css text properties are used to control the appearance and style of text on web page 
+
+ 1. text-align : center / left / right ;
+ example :- h1 {
+    text-align : center ;
+ }
+ 2. text-decoration : underline/overline/line-through/none ; 
+ 3. font-weight : value ; 
+                 100-9000(in hundred form ) 
+                      normal/bold/bolder/lighter ; */
+/* 4.FONT-FAMILY;- 
+   (a) New time roman : tohama , Sans-serif , cursive , fantsy ,
+   #unit in css
+   90 px = 1 inch
+   16 px = 1rem (root element )
+   5. FONT SIZE :- 0 px - 5000px;
+   6. LINE HIGHT :- 2 px /3 px /10px 
+       ||   ||   :- normal; 
+       ||   ||   :- 2/3/4/5/6....
+7. TEXT TRANSFER : upper case / lower case / captilize / none ;
+
+
+Q 1 . CREATE A HEADING ON CENTER ON PAGE WITH ALL ITS TEXT IN CAPITAL .
+Q 2 . SET THE FONT FAMILY OF A H1 TO "TIMES NEW ROMAN " .
+Q 3 . CREATE A DIV INSIDE ANOTHR DIV . 
+SET ID & TEXT "OUTER " FOR THE FIRST ONE & "INNER " FOR THE SECOND ONE .
+SET THE OUTER DIV TEXT SIZE TO 25PX & INNER DIV TEXT SIZE TO 10 PX . 
+ 
+
+Q 1 ) Answer = 
+
+*/
+
+h2{text-transform :uppercase ; text-align:center  }
+h1{text-transform: uppercase ; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;}
+#hs1{
+   font-size: 25px;
+}
+#hs2{
+   font-size: 10px;
+}
+/* #BOX MODEL 
+a . hight b. width 
+
+1. Border 
+2. padding 
+3. Margin 
+
+
+*/
+.box{
+   height: 500px;
+   width: 200;
+   background-color: brown;
+   border-width: 2px;
+   border-style: dotted;
+   padding-left: 40px;
+   
+
+}
+/* #flex box
+let,s play with boxes/divs 
+------------------------------
+1 2 3 4 5 > child 
+2
+3
+4
+<-----------PARENT--------->
+_______________________________
+display:inline/block/inline-block/none;
+display:flex;
+flex-direction :row/column/row-reverse/column-reverse
+
+
+*/
+/* display:flex; 
+      flex-diraction :raw ;
+justify-content ; center/start/end/space-between/space-around/space-evenly -> main axis
+align-items:  ||           -> cross axis
+background-image : url("link")
+
+
+
+      */
+.meow{
+   height: 200px;
+   width: 200px;
+   border: 2px rebeccapurple;
+   padding: 200px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.cat{                                                                                                                                                                                                                                                                                                 ```````                                   `                                                                    
+   height: 100px;
+   width: 100px;
+   border: 2px ;
+}
+
+/*
+ position: static/sticky/fixed/relation
+
+*/
